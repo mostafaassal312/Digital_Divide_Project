@@ -1,0 +1,1001 @@
+Student_ID,Location,Device_Type,Internet_Type,Electricity_Hours,Final_Grade,Status
+20260001,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,13,44.84,Fail
+20260002,Urban (Beirut),Smartphone,4G,23,73.45,Pass
+20260003,Urban (Beirut),Smartphone,Fiber/DSL,18,80.95,Pass
+20260004,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,9,58.88,Pass
+20260005,Rural (Akkar/Bekaa),Shared Device,4G,11,91.42,Pass
+20260006,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,64.55,Pass
+20260007,Rural (Akkar/Bekaa),Shared Device,4G,9,75.13,Pass
+20260008,Urban (Beirut),Laptop,Fiber/DSL,18,100.0,Pass
+20260009,Rural (Akkar/Bekaa),Laptop,3G/Spotty,11,91.8,Pass
+20260010,Urban (Beirut),Laptop,4G,14,86.93,Pass
+20260011,Rural (Akkar/Bekaa),Smartphone,No Internet,12,63.84,Pass
+20260012,Urban (Beirut),Tablet,4G,15,80.3,Pass
+20260013,Rural (Akkar/Bekaa),Smartphone,4G,6,71.37,Pass
+20260014,Rural (Akkar/Bekaa),Shared Device,4G,12,55.61,Pass
+20260015,Urban (Beirut),Laptop,4G,23,94.03,Pass
+20260016,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,7,88.09,Pass
+20260017,Urban (Beirut),Tablet,4G,17,85.62,Pass
+20260018,Urban (Beirut),Laptop,Fiber/DSL,21,96.86,Pass
+20260019,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,12,56.93,Pass
+20260020,Urban (Beirut),Laptop,3G/Spotty,19,82.38,Pass
+20260021,Urban (Beirut),Laptop,Fiber/DSL,23,90.83,Pass
+20260022,Urban (Beirut),Laptop,Fiber/DSL,19,94.03,Pass
+20260023,Urban (Beirut),Smartphone,Fiber/DSL,23,71.58,Pass
+20260024,Refugee Camp,Smartphone,No Internet,6,48.79,Fail
+20260025,Refugee Camp,Shared Device,No Internet,6,53.24,Pass
+20260026,Rural (Akkar/Bekaa),Laptop,3G/Spotty,10,66.41,Pass
+20260027,Urban (Beirut),Laptop,Fiber/DSL,21,100.0,Pass
+20260028,Urban (Beirut),Smartphone,Fiber/DSL,22,83.77,Pass
+20260029,Urban (Beirut),Laptop,Fiber/DSL,19,87.27,Pass
+20260030,Urban (Beirut),Laptop,Fiber/DSL,12,74.67,Pass
+20260031,Urban (Beirut),Laptop,Fiber/DSL,12,88.02,Pass
+20260032,Rural (Akkar/Bekaa),Smartphone,4G,6,58.05,Pass
+20260033,Urban (Beirut),Tablet,Fiber/DSL,12,68.47,Pass
+20260034,Urban (Beirut),Laptop,Fiber/DSL,15,93.21,Pass
+20260035,Urban (Beirut),Laptop,Fiber/DSL,23,89.54,Pass
+20260036,Urban (Beirut),Smartphone,Fiber/DSL,18,95.46,Pass
+20260037,Rural (Akkar/Bekaa),Shared Device,4G,6,77.1,Pass
+20260038,Rural (Akkar/Bekaa),Smartphone,4G,7,76.1,Pass
+20260039,Urban (Beirut),Laptop,Fiber/DSL,17,78.92,Pass
+20260040,Rural (Akkar/Bekaa),Shared Device,No Internet,7,55.92,Pass
+20260041,Refugee Camp,Smartphone,3G/Spotty,5,68.14,Pass
+20260042,Refugee Camp,Shared Device,No Internet,4,40.62,Fail
+20260043,Urban (Beirut),Laptop,3G/Spotty,20,61.44,Pass
+20260044,Refugee Camp,Shared Device,3G/Spotty,4,65.17,Pass
+20260045,Urban (Beirut),Tablet,Fiber/DSL,15,85.26,Pass
+20260046,Urban (Beirut),Laptop,4G,14,88.76,Pass
+20260047,Urban (Beirut),Laptop,Fiber/DSL,15,96.24,Pass
+20260048,Refugee Camp,Smartphone,3G/Spotty,6,68.03,Pass
+20260049,Rural (Akkar/Bekaa),Laptop,3G/Spotty,13,78.25,Pass
+20260050,Refugee Camp,None,No Internet,2,26.28,Fail
+20260051,Rural (Akkar/Bekaa),Smartphone,No Internet,7,49.17,Fail
+20260052,Rural (Akkar/Bekaa),Laptop,3G/Spotty,10,92.85,Pass
+20260053,Refugee Camp,Shared Device,No Internet,3,30.16,Fail
+20260054,Refugee Camp,None,No Internet,6,29.55,Fail
+20260055,Rural (Akkar/Bekaa),Smartphone,4G,10,81.49,Pass
+20260056,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,10,87.4,Pass
+20260057,Rural (Akkar/Bekaa),Smartphone,4G,11,66.88,Pass
+20260058,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,6,82.44,Pass
+20260059,Refugee Camp,Smartphone,No Internet,2,84.45,Pass
+20260060,Rural (Akkar/Bekaa),Smartphone,4G,11,76.49,Pass
+20260061,Refugee Camp,Shared Device,3G/Spotty,7,75.84,Pass
+20260062,Refugee Camp,Shared Device,No Internet,7,57.37,Pass
+20260063,Rural (Akkar/Bekaa),Shared Device,4G,9,68.71,Pass
+20260064,Urban (Beirut),Tablet,3G/Spotty,17,74.68,Pass
+20260065,Rural (Akkar/Bekaa),Smartphone,4G,10,82.36,Pass
+20260066,Urban (Beirut),Laptop,Fiber/DSL,13,81.27,Pass
+20260067,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,7,71.49,Pass
+20260068,Urban (Beirut),Tablet,4G,12,56.84,Pass
+20260069,Urban (Beirut),Laptop,Fiber/DSL,23,90.93,Pass
+20260070,Urban (Beirut),Laptop,Fiber/DSL,13,77.91,Pass
+20260071,Urban (Beirut),Smartphone,Fiber/DSL,23,78.42,Pass
+20260072,Urban (Beirut),Tablet,4G,19,66.75,Pass
+20260073,Urban (Beirut),Tablet,Fiber/DSL,19,85.75,Pass
+20260074,Urban (Beirut),Tablet,Fiber/DSL,22,82.18,Pass
+20260075,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,6,54.88,Pass
+20260076,Rural (Akkar/Bekaa),Shared Device,4G,11,54.82,Pass
+20260077,Urban (Beirut),Laptop,Fiber/DSL,19,100.0,Pass
+20260078,Rural (Akkar/Bekaa),Shared Device,4G,13,49.87,Fail
+20260079,Urban (Beirut),Tablet,4G,13,93.7,Pass
+20260080,Urban (Beirut),Tablet,Fiber/DSL,15,75.53,Pass
+20260081,Refugee Camp,Smartphone,No Internet,5,48.36,Fail
+20260082,Refugee Camp,Shared Device,3G/Spotty,5,52.75,Pass
+20260083,Refugee Camp,Smartphone,3G/Spotty,7,79.24,Pass
+20260084,Urban (Beirut),Laptop,Fiber/DSL,20,100.0,Pass
+20260085,Urban (Beirut),Laptop,Fiber/DSL,17,83.11,Pass
+20260086,Urban (Beirut),Laptop,4G,19,100.0,Pass
+20260087,Rural (Akkar/Bekaa),Smartphone,4G,11,75.45,Pass
+20260088,Urban (Beirut),Laptop,Fiber/DSL,18,95.67,Pass
+20260089,Urban (Beirut),Laptop,Fiber/DSL,23,76.43,Pass
+20260090,Urban (Beirut),Laptop,4G,17,71.79,Pass
+20260091,Refugee Camp,Shared Device,No Internet,6,45.21,Fail
+20260092,Urban (Beirut),Laptop,3G/Spotty,18,88.13,Pass
+20260093,Urban (Beirut),Laptop,Fiber/DSL,22,90.54,Pass
+20260094,Urban (Beirut),Laptop,Fiber/DSL,12,94.7,Pass
+20260095,Urban (Beirut),Smartphone,3G/Spotty,23,98.47,Pass
+20260096,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,10,62.17,Pass
+20260097,Refugee Camp,None,3G/Spotty,5,30.63,Fail
+20260098,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,7,72.1,Pass
+20260099,Urban (Beirut),Laptop,4G,12,76.25,Pass
+20260100,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,10,59.88,Pass
+20260101,Refugee Camp,None,No Internet,3,45.77,Fail
+20260102,Refugee Camp,Shared Device,No Internet,7,64.31,Pass
+20260103,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,63.73,Pass
+20260104,Urban (Beirut),Laptop,Fiber/DSL,20,93.11,Pass
+20260105,Rural (Akkar/Bekaa),Laptop,3G/Spotty,11,86.59,Pass
+20260106,Refugee Camp,Smartphone,3G/Spotty,7,74.15,Pass
+20260107,Rural (Akkar/Bekaa),Smartphone,4G,6,83.68,Pass
+20260108,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,13,53.01,Pass
+20260109,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,6,69.87,Pass
+20260110,Urban (Beirut),Laptop,Fiber/DSL,22,87.99,Pass
+20260111,Urban (Beirut),Laptop,Fiber/DSL,16,85.34,Pass
+20260112,Refugee Camp,Shared Device,No Internet,7,47.59,Fail
+20260113,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,71.1,Pass
+20260114,Rural (Akkar/Bekaa),Smartphone,4G,8,65.38,Pass
+20260115,Urban (Beirut),Laptop,4G,22,75.51,Pass
+20260116,Urban (Beirut),Tablet,Fiber/DSL,14,82.96,Pass
+20260117,Urban (Beirut),Laptop,4G,12,86.75,Pass
+20260118,Urban (Beirut),Laptop,4G,16,95.23,Pass
+20260119,Rural (Akkar/Bekaa),Laptop,4G,11,85.02,Pass
+20260120,Urban (Beirut),Laptop,Fiber/DSL,22,77.04,Pass
+20260121,Refugee Camp,Shared Device,3G/Spotty,4,43.56,Fail
+20260122,Urban (Beirut),Laptop,3G/Spotty,21,79.98,Pass
+20260123,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,13,70.61,Pass
+20260124,Rural (Akkar/Bekaa),Laptop,4G,9,69.76,Pass
+20260125,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,13,77.26,Pass
+20260126,Refugee Camp,Shared Device,No Internet,4,46.8,Fail
+20260127,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,76.14,Pass
+20260128,Urban (Beirut),Laptop,Fiber/DSL,18,74.39,Pass
+20260129,Urban (Beirut),Laptop,Fiber/DSL,23,77.85,Pass
+20260130,Urban (Beirut),Laptop,Fiber/DSL,16,100.0,Pass
+20260131,Refugee Camp,Shared Device,No Internet,4,49.24,Fail
+20260132,Urban (Beirut),Laptop,4G,16,89.17,Pass
+20260133,Urban (Beirut),Laptop,3G/Spotty,14,95.43,Pass
+20260134,Rural (Akkar/Bekaa),Smartphone,4G,9,78.45,Pass
+20260135,Urban (Beirut),Laptop,Fiber/DSL,12,99.31,Pass
+20260136,Urban (Beirut),Tablet,Fiber/DSL,21,90.8,Pass
+20260137,Rural (Akkar/Bekaa),Laptop,3G/Spotty,13,62.28,Pass
+20260138,Urban (Beirut),Tablet,4G,22,77.2,Pass
+20260139,Urban (Beirut),Tablet,4G,20,75.47,Pass
+20260140,Rural (Akkar/Bekaa),Smartphone,4G,13,85.04,Pass
+20260141,Rural (Akkar/Bekaa),Smartphone,4G,7,56.27,Pass
+20260142,Refugee Camp,Shared Device,3G/Spotty,4,72.54,Pass
+20260143,Rural (Akkar/Bekaa),Laptop,3G/Spotty,6,79.15,Pass
+20260144,Urban (Beirut),Tablet,Fiber/DSL,22,77.76,Pass
+20260145,Urban (Beirut),Laptop,Fiber/DSL,22,94.49,Pass
+20260146,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,13,71.76,Pass
+20260147,Rural (Akkar/Bekaa),Smartphone,4G,12,54.29,Pass
+20260148,Refugee Camp,Smartphone,No Internet,2,61.85,Pass
+20260149,Urban (Beirut),Laptop,Fiber/DSL,17,91.37,Pass
+20260150,Urban (Beirut),Laptop,3G/Spotty,13,72.09,Pass
+20260151,Urban (Beirut),Laptop,Fiber/DSL,12,100.0,Pass
+20260152,Urban (Beirut),Laptop,3G/Spotty,18,88.01,Pass
+20260153,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,9,65.78,Pass
+20260154,Refugee Camp,Shared Device,No Internet,4,25.57,Fail
+20260155,Urban (Beirut),Tablet,4G,21,86.65,Pass
+20260156,Urban (Beirut),Smartphone,3G/Spotty,23,75.35,Pass
+20260157,Refugee Camp,Shared Device,3G/Spotty,2,80.16,Pass
+20260158,Urban (Beirut),Tablet,Fiber/DSL,16,80.83,Pass
+20260159,Refugee Camp,None,3G/Spotty,2,58.11,Pass
+20260160,Urban (Beirut),Smartphone,Fiber/DSL,12,86.73,Pass
+20260161,Rural (Akkar/Bekaa),Laptop,3G/Spotty,10,85.03,Pass
+20260162,Urban (Beirut),Tablet,Fiber/DSL,17,89.59,Pass
+20260163,Rural (Akkar/Bekaa),Shared Device,No Internet,10,20.76,Fail
+20260164,Rural (Akkar/Bekaa),Laptop,3G/Spotty,13,90.75,Pass
+20260165,Urban (Beirut),Laptop,Fiber/DSL,14,93.46,Pass
+20260166,Urban (Beirut),Laptop,3G/Spotty,16,98.93,Pass
+20260167,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,9,60.82,Pass
+20260168,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,83.22,Pass
+20260169,Urban (Beirut),Smartphone,Fiber/DSL,21,67.38,Pass
+20260170,Urban (Beirut),Laptop,Fiber/DSL,12,94.49,Pass
+20260171,Urban (Beirut),Laptop,Fiber/DSL,18,83.72,Pass
+20260172,Urban (Beirut),Tablet,3G/Spotty,16,92.21,Pass
+20260173,Urban (Beirut),Laptop,Fiber/DSL,16,95.08,Pass
+20260174,Urban (Beirut),Tablet,4G,15,72.43,Pass
+20260175,Urban (Beirut),Laptop,Fiber/DSL,12,76.6,Pass
+20260176,Rural (Akkar/Bekaa),Laptop,3G/Spotty,13,80.5,Pass
+20260177,Urban (Beirut),Laptop,4G,15,80.63,Pass
+20260178,Urban (Beirut),Tablet,Fiber/DSL,22,91.33,Pass
+20260179,Rural (Akkar/Bekaa),Shared Device,4G,7,59.4,Pass
+20260180,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,73.23,Pass
+20260181,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,6,57.59,Pass
+20260182,Urban (Beirut),Laptop,Fiber/DSL,22,95.12,Pass
+20260183,Urban (Beirut),Laptop,4G,12,87.88,Pass
+20260184,Refugee Camp,Smartphone,No Internet,2,63.07,Pass
+20260185,Urban (Beirut),Laptop,Fiber/DSL,12,82.91,Pass
+20260186,Refugee Camp,Shared Device,3G/Spotty,5,49.54,Fail
+20260187,Refugee Camp,None,No Internet,5,41.72,Fail
+20260188,Rural (Akkar/Bekaa),Laptop,4G,7,67.66,Pass
+20260189,Rural (Akkar/Bekaa),Smartphone,4G,8,68.11,Pass
+20260190,Urban (Beirut),Tablet,4G,23,79.59,Pass
+20260191,Urban (Beirut),Laptop,Fiber/DSL,22,92.68,Pass
+20260192,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,12,68.23,Pass
+20260193,Urban (Beirut),Laptop,Fiber/DSL,18,99.06,Pass
+20260194,Urban (Beirut),Tablet,Fiber/DSL,20,82.84,Pass
+20260195,Urban (Beirut),Laptop,Fiber/DSL,16,100.0,Pass
+20260196,Urban (Beirut),Laptop,Fiber/DSL,22,94.71,Pass
+20260197,Rural (Akkar/Bekaa),Shared Device,4G,11,54.17,Pass
+20260198,Rural (Akkar/Bekaa),Smartphone,No Internet,8,77.48,Pass
+20260199,Refugee Camp,Shared Device,3G/Spotty,4,71.22,Pass
+20260200,Urban (Beirut),Tablet,Fiber/DSL,20,72.14,Pass
+20260201,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,11,78.53,Pass
+20260202,Urban (Beirut),Laptop,3G/Spotty,23,100.0,Pass
+20260203,Refugee Camp,None,No Internet,2,26.69,Fail
+20260204,Urban (Beirut),Tablet,Fiber/DSL,14,90.91,Pass
+20260205,Urban (Beirut),Laptop,Fiber/DSL,20,91.85,Pass
+20260206,Rural (Akkar/Bekaa),Shared Device,4G,10,47.89,Fail
+20260207,Urban (Beirut),Laptop,Fiber/DSL,12,82.23,Pass
+20260208,Refugee Camp,Shared Device,3G/Spotty,6,55.46,Pass
+20260209,Urban (Beirut),Tablet,Fiber/DSL,12,73.46,Pass
+20260210,Urban (Beirut),Tablet,Fiber/DSL,20,87.33,Pass
+20260211,Refugee Camp,Smartphone,3G/Spotty,4,73.47,Pass
+20260212,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,84.04,Pass
+20260213,Rural (Akkar/Bekaa),Smartphone,4G,9,71.62,Pass
+20260214,Urban (Beirut),Tablet,Fiber/DSL,16,77.15,Pass
+20260215,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,13,88.87,Pass
+20260216,Refugee Camp,Smartphone,3G/Spotty,3,66.25,Pass
+20260217,Urban (Beirut),Laptop,Fiber/DSL,20,79.71,Pass
+20260218,Refugee Camp,Shared Device,No Internet,3,46.91,Fail
+20260219,Urban (Beirut),Laptop,4G,21,85.13,Pass
+20260220,Urban (Beirut),Laptop,3G/Spotty,18,90.01,Pass
+20260221,Refugee Camp,Shared Device,No Internet,5,41.74,Fail
+20260222,Urban (Beirut),Laptop,Fiber/DSL,21,87.37,Pass
+20260223,Urban (Beirut),Laptop,Fiber/DSL,12,88.72,Pass
+20260224,Urban (Beirut),Tablet,Fiber/DSL,17,92.26,Pass
+20260225,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,9,84.69,Pass
+20260226,Urban (Beirut),Laptop,Fiber/DSL,14,84.93,Pass
+20260227,Rural (Akkar/Bekaa),Laptop,3G/Spotty,8,82.82,Pass
+20260228,Refugee Camp,Smartphone,No Internet,4,70.06,Pass
+20260229,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,10,63.28,Pass
+20260230,Urban (Beirut),Tablet,3G/Spotty,22,82.66,Pass
+20260231,Urban (Beirut),Laptop,4G,22,92.04,Pass
+20260232,Urban (Beirut),Laptop,Fiber/DSL,18,88.19,Pass
+20260233,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,13,79.54,Pass
+20260234,Refugee Camp,Shared Device,No Internet,6,53.13,Pass
+20260235,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,81.2,Pass
+20260236,Refugee Camp,Smartphone,No Internet,3,66.96,Pass
+20260237,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,12,62.52,Pass
+20260238,Urban (Beirut),Laptop,Fiber/DSL,16,100.0,Pass
+20260239,Refugee Camp,Shared Device,No Internet,4,34.35,Fail
+20260240,Refugee Camp,None,No Internet,7,16.43,Fail
+20260241,Rural (Akkar/Bekaa),Shared Device,4G,11,59.72,Pass
+20260242,Urban (Beirut),Tablet,Fiber/DSL,13,84.99,Pass
+20260243,Urban (Beirut),Laptop,4G,23,88.2,Pass
+20260244,Urban (Beirut),Tablet,Fiber/DSL,23,82.06,Pass
+20260245,Rural (Akkar/Bekaa),Smartphone,4G,11,65.0,Pass
+20260246,Rural (Akkar/Bekaa),Laptop,3G/Spotty,6,80.02,Pass
+20260247,Refugee Camp,Shared Device,3G/Spotty,5,53.26,Pass
+20260248,Refugee Camp,Shared Device,No Internet,5,48.85,Fail
+20260249,Rural (Akkar/Bekaa),Smartphone,No Internet,6,63.16,Pass
+20260250,Rural (Akkar/Bekaa),Laptop,3G/Spotty,12,94.29,Pass
+20260251,Urban (Beirut),Laptop,Fiber/DSL,13,87.16,Pass
+20260252,Urban (Beirut),Laptop,Fiber/DSL,21,92.6,Pass
+20260253,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,9,73.36,Pass
+20260254,Urban (Beirut),Laptop,Fiber/DSL,18,95.29,Pass
+20260255,Urban (Beirut),Laptop,Fiber/DSL,23,88.73,Pass
+20260256,Urban (Beirut),Laptop,Fiber/DSL,22,96.25,Pass
+20260257,Refugee Camp,None,No Internet,6,17.94,Fail
+20260258,Urban (Beirut),Tablet,Fiber/DSL,17,87.07,Pass
+20260259,Refugee Camp,None,No Internet,4,9.93,Fail
+20260260,Refugee Camp,Shared Device,No Internet,7,48.44,Fail
+20260261,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,13,75.19,Pass
+20260262,Refugee Camp,Shared Device,No Internet,3,50.73,Pass
+20260263,Urban (Beirut),Smartphone,Fiber/DSL,16,91.6,Pass
+20260264,Urban (Beirut),Laptop,4G,23,100.0,Pass
+20260265,Urban (Beirut),Tablet,Fiber/DSL,22,92.34,Pass
+20260266,Urban (Beirut),Tablet,Fiber/DSL,23,97.0,Pass
+20260267,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,8,61.62,Pass
+20260268,Refugee Camp,None,3G/Spotty,7,42.37,Fail
+20260269,Refugee Camp,Shared Device,3G/Spotty,4,63.54,Pass
+20260270,Urban (Beirut),Laptop,Fiber/DSL,23,100.0,Pass
+20260271,Urban (Beirut),Laptop,4G,18,88.62,Pass
+20260272,Urban (Beirut),Laptop,Fiber/DSL,14,80.55,Pass
+20260273,Urban (Beirut),Laptop,4G,14,95.28,Pass
+20260274,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,9,63.58,Pass
+20260275,Urban (Beirut),Laptop,Fiber/DSL,12,77.09,Pass
+20260276,Urban (Beirut),Tablet,Fiber/DSL,18,87.76,Pass
+20260277,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,10,74.72,Pass
+20260278,Urban (Beirut),Laptop,Fiber/DSL,20,82.89,Pass
+20260279,Rural (Akkar/Bekaa),Smartphone,4G,8,72.37,Pass
+20260280,Urban (Beirut),Laptop,4G,18,84.28,Pass
+20260281,Rural (Akkar/Bekaa),Smartphone,No Internet,7,62.58,Pass
+20260282,Urban (Beirut),Laptop,Fiber/DSL,12,93.28,Pass
+20260283,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,12,45.12,Fail
+20260284,Urban (Beirut),Tablet,3G/Spotty,16,80.15,Pass
+20260285,Urban (Beirut),Tablet,4G,15,75.19,Pass
+20260286,Urban (Beirut),Laptop,Fiber/DSL,15,100.0,Pass
+20260287,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,71.39,Pass
+20260288,Urban (Beirut),Laptop,Fiber/DSL,21,94.08,Pass
+20260289,Urban (Beirut),Laptop,Fiber/DSL,13,100.0,Pass
+20260290,Urban (Beirut),Tablet,4G,20,67.49,Pass
+20260291,Urban (Beirut),Laptop,Fiber/DSL,18,100.0,Pass
+20260292,Urban (Beirut),Laptop,Fiber/DSL,13,100.0,Pass
+20260293,Urban (Beirut),Tablet,Fiber/DSL,21,72.62,Pass
+20260294,Refugee Camp,Shared Device,No Internet,7,59.55,Pass
+20260295,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,9,57.04,Pass
+20260296,Urban (Beirut),Tablet,Fiber/DSL,15,77.58,Pass
+20260297,Refugee Camp,Shared Device,No Internet,7,51.01,Pass
+20260298,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,75.72,Pass
+20260299,Refugee Camp,Shared Device,No Internet,5,35.9,Fail
+20260300,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,72.56,Pass
+20260301,Urban (Beirut),Laptop,Fiber/DSL,20,96.78,Pass
+20260302,Refugee Camp,None,No Internet,3,30.83,Fail
+20260303,Urban (Beirut),Laptop,Fiber/DSL,15,91.37,Pass
+20260304,Urban (Beirut),Tablet,Fiber/DSL,14,70.28,Pass
+20260305,Rural (Akkar/Bekaa),Shared Device,4G,12,63.41,Pass
+20260306,Rural (Akkar/Bekaa),Laptop,4G,13,74.55,Pass
+20260307,Refugee Camp,Smartphone,No Internet,2,71.83,Pass
+20260308,Rural (Akkar/Bekaa),Shared Device,4G,12,40.1,Fail
+20260309,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,70.51,Pass
+20260310,Refugee Camp,Shared Device,No Internet,3,31.48,Fail
+20260311,Urban (Beirut),Smartphone,4G,22,89.37,Pass
+20260312,Urban (Beirut),Laptop,4G,14,79.75,Pass
+20260313,Urban (Beirut),Laptop,Fiber/DSL,22,87.68,Pass
+20260314,Rural (Akkar/Bekaa),Laptop,3G/Spotty,13,83.7,Pass
+20260315,Urban (Beirut),Tablet,4G,16,98.08,Pass
+20260316,Refugee Camp,None,No Internet,3,31.63,Fail
+20260317,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,11,76.87,Pass
+20260318,Urban (Beirut),Laptop,Fiber/DSL,14,100.0,Pass
+20260319,Urban (Beirut),Laptop,Fiber/DSL,19,84.74,Pass
+20260320,Urban (Beirut),Smartphone,4G,15,90.69,Pass
+20260321,Refugee Camp,Shared Device,No Internet,3,43.08,Fail
+20260322,Refugee Camp,Smartphone,No Internet,3,53.91,Pass
+20260323,Urban (Beirut),Laptop,Fiber/DSL,12,100.0,Pass
+20260324,Refugee Camp,Smartphone,No Internet,4,55.54,Pass
+20260325,Rural (Akkar/Bekaa),Shared Device,No Internet,6,45.93,Fail
+20260326,Urban (Beirut),Laptop,3G/Spotty,18,86.7,Pass
+20260327,Refugee Camp,Shared Device,3G/Spotty,4,82.08,Pass
+20260328,Urban (Beirut),Laptop,Fiber/DSL,20,91.87,Pass
+20260329,Refugee Camp,Shared Device,No Internet,7,46.9,Fail
+20260330,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,6,47.7,Fail
+20260331,Refugee Camp,Shared Device,3G/Spotty,3,56.66,Pass
+20260332,Refugee Camp,Shared Device,No Internet,6,66.94,Pass
+20260333,Refugee Camp,Shared Device,No Internet,6,26.75,Fail
+20260334,Refugee Camp,Smartphone,No Internet,6,44.64,Fail
+20260335,Refugee Camp,Smartphone,No Internet,5,56.92,Pass
+20260336,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,6,77.5,Pass
+20260337,Urban (Beirut),Smartphone,Fiber/DSL,12,86.12,Pass
+20260338,Urban (Beirut),Smartphone,4G,19,81.38,Pass
+20260339,Urban (Beirut),Laptop,4G,12,89.49,Pass
+20260340,Urban (Beirut),Laptop,Fiber/DSL,12,72.22,Pass
+20260341,Urban (Beirut),Laptop,Fiber/DSL,18,86.12,Pass
+20260342,Urban (Beirut),Laptop,4G,18,84.15,Pass
+20260343,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,72.05,Pass
+20260344,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,87.96,Pass
+20260345,Urban (Beirut),Smartphone,Fiber/DSL,17,81.95,Pass
+20260346,Urban (Beirut),Laptop,4G,17,91.32,Pass
+20260347,Rural (Akkar/Bekaa),Smartphone,4G,6,90.99,Pass
+20260348,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,8,72.13,Pass
+20260349,Urban (Beirut),Smartphone,Fiber/DSL,19,84.38,Pass
+20260350,Refugee Camp,None,No Internet,2,18.95,Fail
+20260351,Urban (Beirut),Laptop,4G,21,94.02,Pass
+20260352,Urban (Beirut),Laptop,3G/Spotty,15,73.61,Pass
+20260353,Refugee Camp,None,No Internet,6,25.89,Fail
+20260354,Refugee Camp,Shared Device,3G/Spotty,3,61.44,Pass
+20260355,Urban (Beirut),Tablet,Fiber/DSL,21,72.19,Pass
+20260356,Urban (Beirut),Laptop,4G,14,82.06,Pass
+20260357,Rural (Akkar/Bekaa),Laptop,3G/Spotty,12,89.24,Pass
+20260358,Urban (Beirut),Laptop,Fiber/DSL,18,100.0,Pass
+20260359,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,67.3,Pass
+20260360,Refugee Camp,Smartphone,No Internet,2,56.29,Pass
+20260361,Urban (Beirut),Smartphone,Fiber/DSL,21,95.62,Pass
+20260362,Urban (Beirut),Laptop,Fiber/DSL,16,92.14,Pass
+20260363,Urban (Beirut),Tablet,4G,22,75.67,Pass
+20260364,Refugee Camp,Smartphone,3G/Spotty,6,80.19,Pass
+20260365,Urban (Beirut),Smartphone,4G,18,58.39,Pass
+20260366,Urban (Beirut),Laptop,4G,21,96.66,Pass
+20260367,Urban (Beirut),Laptop,Fiber/DSL,23,92.8,Pass
+20260368,Rural (Akkar/Bekaa),Smartphone,4G,8,64.89,Pass
+20260369,Refugee Camp,Shared Device,No Internet,3,75.28,Pass
+20260370,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,73.26,Pass
+20260371,Urban (Beirut),Tablet,4G,18,88.35,Pass
+20260372,Refugee Camp,Smartphone,No Internet,7,54.84,Pass
+20260373,Rural (Akkar/Bekaa),Shared Device,4G,6,77.08,Pass
+20260374,Urban (Beirut),Tablet,4G,14,90.84,Pass
+20260375,Refugee Camp,Shared Device,3G/Spotty,5,72.43,Pass
+20260376,Urban (Beirut),Laptop,Fiber/DSL,18,98.37,Pass
+20260377,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,83.75,Pass
+20260378,Urban (Beirut),Smartphone,Fiber/DSL,12,80.52,Pass
+20260379,Urban (Beirut),Tablet,Fiber/DSL,17,97.18,Pass
+20260380,Refugee Camp,None,No Internet,2,38.03,Fail
+20260381,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,7,79.58,Pass
+20260382,Urban (Beirut),Laptop,3G/Spotty,13,100.0,Pass
+20260383,Urban (Beirut),Tablet,Fiber/DSL,23,99.62,Pass
+20260384,Refugee Camp,None,No Internet,7,27.99,Fail
+20260385,Rural (Akkar/Bekaa),Shared Device,4G,13,52.57,Pass
+20260386,Urban (Beirut),Laptop,4G,14,89.17,Pass
+20260387,Urban (Beirut),Smartphone,3G/Spotty,13,78.44,Pass
+20260388,Refugee Camp,None,3G/Spotty,4,52.16,Pass
+20260389,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,6,90.02,Pass
+20260390,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,81.95,Pass
+20260391,Urban (Beirut),Tablet,4G,16,89.65,Pass
+20260392,Refugee Camp,Shared Device,No Internet,4,61.99,Pass
+20260393,Urban (Beirut),Laptop,Fiber/DSL,19,100.0,Pass
+20260394,Urban (Beirut),Laptop,3G/Spotty,14,86.9,Pass
+20260395,Refugee Camp,Shared Device,No Internet,2,27.73,Fail
+20260396,Refugee Camp,Shared Device,No Internet,5,41.62,Fail
+20260397,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,13,77.82,Pass
+20260398,Refugee Camp,Smartphone,No Internet,2,42.56,Fail
+20260399,Refugee Camp,Shared Device,3G/Spotty,7,63.31,Pass
+20260400,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,11,70.98,Pass
+20260401,Urban (Beirut),Laptop,Fiber/DSL,22,75.16,Pass
+20260402,Urban (Beirut),Tablet,Fiber/DSL,20,83.67,Pass
+20260403,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,75.18,Pass
+20260404,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,61.37,Pass
+20260405,Urban (Beirut),Tablet,Fiber/DSL,16,88.88,Pass
+20260406,Urban (Beirut),Laptop,3G/Spotty,14,90.3,Pass
+20260407,Rural (Akkar/Bekaa),Laptop,3G/Spotty,6,84.53,Pass
+20260408,Urban (Beirut),Laptop,Fiber/DSL,23,95.8,Pass
+20260409,Refugee Camp,Shared Device,3G/Spotty,7,75.22,Pass
+20260410,Rural (Akkar/Bekaa),Smartphone,4G,9,79.06,Pass
+20260411,Urban (Beirut),Tablet,Fiber/DSL,13,93.75,Pass
+20260412,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,72.8,Pass
+20260413,Refugee Camp,Shared Device,3G/Spotty,3,59.8,Pass
+20260414,Urban (Beirut),Tablet,4G,16,89.13,Pass
+20260415,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,12,54.34,Pass
+20260416,Refugee Camp,Shared Device,No Internet,6,53.49,Pass
+20260417,Refugee Camp,Shared Device,3G/Spotty,3,36.48,Fail
+20260418,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,82.91,Pass
+20260419,Urban (Beirut),Tablet,Fiber/DSL,21,75.28,Pass
+20260420,Urban (Beirut),Laptop,Fiber/DSL,21,89.26,Pass
+20260421,Urban (Beirut),Laptop,Fiber/DSL,12,94.96,Pass
+20260422,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,56.84,Pass
+20260423,Rural (Akkar/Bekaa),Laptop,3G/Spotty,7,100.0,Pass
+20260424,Urban (Beirut),Tablet,Fiber/DSL,15,66.84,Pass
+20260425,Refugee Camp,None,No Internet,2,15.32,Fail
+20260426,Urban (Beirut),Laptop,Fiber/DSL,12,87.37,Pass
+20260427,Urban (Beirut),Tablet,Fiber/DSL,12,89.68,Pass
+20260428,Urban (Beirut),Tablet,Fiber/DSL,22,73.52,Pass
+20260429,Urban (Beirut),Laptop,Fiber/DSL,21,100.0,Pass
+20260430,Refugee Camp,Shared Device,No Internet,6,61.13,Pass
+20260431,Refugee Camp,Shared Device,No Internet,5,60.54,Pass
+20260432,Refugee Camp,Smartphone,3G/Spotty,4,79.45,Pass
+20260433,Rural (Akkar/Bekaa),Smartphone,4G,7,70.02,Pass
+20260434,Refugee Camp,Shared Device,3G/Spotty,3,51.7,Pass
+20260435,Refugee Camp,Shared Device,No Internet,4,50.8,Pass
+20260436,Refugee Camp,Shared Device,3G/Spotty,2,53.64,Pass
+20260437,Refugee Camp,Shared Device,3G/Spotty,4,53.47,Pass
+20260438,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,8,62.98,Pass
+20260439,Refugee Camp,Shared Device,3G/Spotty,7,58.83,Pass
+20260440,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,89.61,Pass
+20260441,Rural (Akkar/Bekaa),Shared Device,4G,13,58.73,Pass
+20260442,Urban (Beirut),Smartphone,Fiber/DSL,19,72.3,Pass
+20260443,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,6,75.21,Pass
+20260444,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,6,66.65,Pass
+20260445,Rural (Akkar/Bekaa),Laptop,3G/Spotty,10,57.61,Pass
+20260446,Urban (Beirut),Laptop,Fiber/DSL,15,88.24,Pass
+20260447,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,87.44,Pass
+20260448,Refugee Camp,Shared Device,No Internet,3,61.86,Pass
+20260449,Urban (Beirut),Smartphone,4G,22,72.79,Pass
+20260450,Refugee Camp,Shared Device,No Internet,2,41.6,Fail
+20260451,Rural (Akkar/Bekaa),Shared Device,No Internet,12,41.52,Fail
+20260452,Urban (Beirut),Laptop,Fiber/DSL,12,87.35,Pass
+20260453,Rural (Akkar/Bekaa),Smartphone,4G,10,75.32,Pass
+20260454,Urban (Beirut),Laptop,Fiber/DSL,22,100.0,Pass
+20260455,Urban (Beirut),Tablet,Fiber/DSL,12,70.19,Pass
+20260456,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,79.67,Pass
+20260457,Urban (Beirut),Tablet,Fiber/DSL,18,71.36,Pass
+20260458,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,96.97,Pass
+20260459,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,88.39,Pass
+20260460,Rural (Akkar/Bekaa),Shared Device,4G,13,58.29,Pass
+20260461,Rural (Akkar/Bekaa),Shared Device,4G,11,64.32,Pass
+20260462,Urban (Beirut),Smartphone,3G/Spotty,23,79.81,Pass
+20260463,Urban (Beirut),Laptop,Fiber/DSL,18,87.7,Pass
+20260464,Urban (Beirut),Smartphone,Fiber/DSL,20,89.58,Pass
+20260465,Urban (Beirut),Laptop,Fiber/DSL,22,96.65,Pass
+20260466,Urban (Beirut),Laptop,Fiber/DSL,20,94.79,Pass
+20260467,Refugee Camp,Shared Device,3G/Spotty,6,55.16,Pass
+20260468,Urban (Beirut),Laptop,Fiber/DSL,19,98.52,Pass
+20260469,Urban (Beirut),Smartphone,Fiber/DSL,22,73.22,Pass
+20260470,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,10,84.46,Pass
+20260471,Urban (Beirut),Laptop,Fiber/DSL,17,87.47,Pass
+20260472,Refugee Camp,Smartphone,3G/Spotty,3,75.82,Pass
+20260473,Urban (Beirut),Tablet,Fiber/DSL,13,77.11,Pass
+20260474,Urban (Beirut),Tablet,Fiber/DSL,22,84.77,Pass
+20260475,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,74.28,Pass
+20260476,Rural (Akkar/Bekaa),Shared Device,4G,6,75.18,Pass
+20260477,Urban (Beirut),Laptop,Fiber/DSL,17,83.94,Pass
+20260478,Urban (Beirut),Laptop,4G,20,87.91,Pass
+20260479,Rural (Akkar/Bekaa),Smartphone,4G,8,76.76,Pass
+20260480,Urban (Beirut),Smartphone,Fiber/DSL,15,84.59,Pass
+20260481,Refugee Camp,None,No Internet,7,45.23,Fail
+20260482,Rural (Akkar/Bekaa),Shared Device,4G,10,62.67,Pass
+20260483,Rural (Akkar/Bekaa),Smartphone,4G,11,98.66,Pass
+20260484,Refugee Camp,Smartphone,No Internet,5,31.63,Fail
+20260485,Refugee Camp,Shared Device,3G/Spotty,6,62.68,Pass
+20260486,Rural (Akkar/Bekaa),Laptop,3G/Spotty,12,68.5,Pass
+20260487,Urban (Beirut),Laptop,Fiber/DSL,22,100.0,Pass
+20260488,Refugee Camp,None,3G/Spotty,7,42.02,Fail
+20260489,Refugee Camp,Smartphone,No Internet,5,67.21,Pass
+20260490,Urban (Beirut),Smartphone,Fiber/DSL,16,93.15,Pass
+20260491,Urban (Beirut),Tablet,4G,12,75.42,Pass
+20260492,Refugee Camp,None,3G/Spotty,3,47.99,Fail
+20260493,Urban (Beirut),Laptop,Fiber/DSL,22,99.03,Pass
+20260494,Urban (Beirut),Tablet,Fiber/DSL,14,85.19,Pass
+20260495,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,62.7,Pass
+20260496,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,7,67.72,Pass
+20260497,Urban (Beirut),Laptop,4G,18,82.54,Pass
+20260498,Refugee Camp,Shared Device,No Internet,2,31.78,Fail
+20260499,Urban (Beirut),Smartphone,Fiber/DSL,14,74.11,Pass
+20260500,Refugee Camp,Smartphone,No Internet,5,81.86,Pass
+20260501,Urban (Beirut),Smartphone,Fiber/DSL,22,76.14,Pass
+20260502,Refugee Camp,Shared Device,3G/Spotty,7,66.27,Pass
+20260503,Urban (Beirut),Laptop,Fiber/DSL,14,89.06,Pass
+20260504,Rural (Akkar/Bekaa),Laptop,No Internet,12,56.88,Pass
+20260505,Urban (Beirut),Tablet,Fiber/DSL,15,73.72,Pass
+20260506,Urban (Beirut),Tablet,Fiber/DSL,20,88.09,Pass
+20260507,Refugee Camp,Shared Device,3G/Spotty,3,50.32,Pass
+20260508,Refugee Camp,Smartphone,3G/Spotty,3,73.78,Pass
+20260509,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,63.97,Pass
+20260510,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,9,60.91,Pass
+20260511,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,85.47,Pass
+20260512,Urban (Beirut),Laptop,Fiber/DSL,12,84.82,Pass
+20260513,Urban (Beirut),Tablet,Fiber/DSL,17,97.66,Pass
+20260514,Urban (Beirut),Laptop,4G,16,100.0,Pass
+20260515,Urban (Beirut),Tablet,4G,23,95.63,Pass
+20260516,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,70.07,Pass
+20260517,Rural (Akkar/Bekaa),Smartphone,4G,9,56.43,Pass
+20260518,Urban (Beirut),Laptop,4G,18,97.92,Pass
+20260519,Urban (Beirut),Laptop,Fiber/DSL,20,95.75,Pass
+20260520,Refugee Camp,Shared Device,No Internet,2,43.32,Fail
+20260521,Refugee Camp,None,3G/Spotty,2,49.04,Fail
+20260522,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,62.7,Pass
+20260523,Refugee Camp,Smartphone,No Internet,6,45.96,Fail
+20260524,Rural (Akkar/Bekaa),Laptop,4G,12,100.0,Pass
+20260525,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,10,58.91,Pass
+20260526,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,9,78.89,Pass
+20260527,Rural (Akkar/Bekaa),Shared Device,No Internet,7,27.11,Fail
+20260528,Urban (Beirut),Laptop,Fiber/DSL,18,88.15,Pass
+20260529,Urban (Beirut),Laptop,Fiber/DSL,23,93.61,Pass
+20260530,Urban (Beirut),Laptop,Fiber/DSL,16,92.14,Pass
+20260531,Urban (Beirut),Laptop,Fiber/DSL,15,99.45,Pass
+20260532,Urban (Beirut),Laptop,Fiber/DSL,17,83.61,Pass
+20260533,Urban (Beirut),Tablet,Fiber/DSL,21,70.01,Pass
+20260534,Urban (Beirut),Laptop,Fiber/DSL,17,85.11,Pass
+20260535,Refugee Camp,Smartphone,3G/Spotty,4,66.27,Pass
+20260536,Urban (Beirut),Laptop,Fiber/DSL,21,93.45,Pass
+20260537,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,6,69.57,Pass
+20260538,Refugee Camp,Smartphone,3G/Spotty,2,67.5,Pass
+20260539,Rural (Akkar/Bekaa),Shared Device,No Internet,11,31.74,Fail
+20260540,Refugee Camp,Shared Device,No Internet,5,38.36,Fail
+20260541,Urban (Beirut),Tablet,Fiber/DSL,17,82.47,Pass
+20260542,Rural (Akkar/Bekaa),Smartphone,No Internet,9,53.2,Pass
+20260543,Refugee Camp,Shared Device,No Internet,2,47.02,Fail
+20260544,Urban (Beirut),Smartphone,Fiber/DSL,19,99.66,Pass
+20260545,Rural (Akkar/Bekaa),Laptop,4G,13,93.82,Pass
+20260546,Refugee Camp,Shared Device,3G/Spotty,7,48.9,Fail
+20260547,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,6,52.48,Pass
+20260548,Refugee Camp,None,3G/Spotty,4,45.48,Fail
+20260549,Refugee Camp,Smartphone,No Internet,6,58.51,Pass
+20260550,Urban (Beirut),Laptop,4G,21,88.23,Pass
+20260551,Refugee Camp,Shared Device,No Internet,5,47.08,Fail
+20260552,Rural (Akkar/Bekaa),Shared Device,4G,9,66.31,Pass
+20260553,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,73.68,Pass
+20260554,Urban (Beirut),Laptop,4G,14,91.33,Pass
+20260555,Urban (Beirut),Laptop,4G,22,69.71,Pass
+20260556,Urban (Beirut),Smartphone,Fiber/DSL,15,91.14,Pass
+20260557,Urban (Beirut),Laptop,Fiber/DSL,20,100.0,Pass
+20260558,Urban (Beirut),Tablet,4G,12,63.72,Pass
+20260559,Refugee Camp,Shared Device,No Internet,7,36.53,Fail
+20260560,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,6,51.95,Pass
+20260561,Refugee Camp,None,3G/Spotty,6,56.47,Pass
+20260562,Urban (Beirut),Smartphone,Fiber/DSL,20,89.09,Pass
+20260563,Refugee Camp,Smartphone,No Internet,4,63.69,Pass
+20260564,Refugee Camp,None,No Internet,5,41.64,Fail
+20260565,Refugee Camp,Smartphone,3G/Spotty,4,49.92,Fail
+20260566,Refugee Camp,Shared Device,No Internet,6,48.48,Fail
+20260567,Refugee Camp,Shared Device,No Internet,6,41.22,Fail
+20260568,Urban (Beirut),Laptop,Fiber/DSL,22,91.57,Pass
+20260569,Urban (Beirut),Laptop,4G,14,100.0,Pass
+20260570,Urban (Beirut),Tablet,4G,19,83.55,Pass
+20260571,Rural (Akkar/Bekaa),Smartphone,4G,8,82.14,Pass
+20260572,Urban (Beirut),Laptop,4G,20,90.54,Pass
+20260573,Urban (Beirut),Tablet,Fiber/DSL,19,97.18,Pass
+20260574,Rural (Akkar/Bekaa),Laptop,3G/Spotty,13,84.09,Pass
+20260575,Refugee Camp,Smartphone,No Internet,5,47.57,Fail
+20260576,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,8,53.94,Pass
+20260577,Urban (Beirut),Laptop,Fiber/DSL,22,94.73,Pass
+20260578,Urban (Beirut),Laptop,Fiber/DSL,22,100.0,Pass
+20260579,Urban (Beirut),Laptop,Fiber/DSL,13,95.61,Pass
+20260580,Urban (Beirut),Tablet,Fiber/DSL,14,90.78,Pass
+20260581,Refugee Camp,Smartphone,No Internet,2,54.74,Pass
+20260582,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,9,84.96,Pass
+20260583,Urban (Beirut),Tablet,4G,23,76.91,Pass
+20260584,Urban (Beirut),Laptop,Fiber/DSL,12,88.76,Pass
+20260585,Rural (Akkar/Bekaa),Smartphone,4G,11,61.01,Pass
+20260586,Urban (Beirut),Laptop,3G/Spotty,18,82.12,Pass
+20260587,Urban (Beirut),Laptop,Fiber/DSL,22,100.0,Pass
+20260588,Refugee Camp,Shared Device,No Internet,6,28.76,Fail
+20260589,Urban (Beirut),Tablet,Fiber/DSL,12,81.09,Pass
+20260590,Urban (Beirut),Tablet,Fiber/DSL,15,87.15,Pass
+20260591,Refugee Camp,Shared Device,3G/Spotty,3,54.02,Pass
+20260592,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,7,66.46,Pass
+20260593,Urban (Beirut),Laptop,4G,13,81.02,Pass
+20260594,Refugee Camp,Shared Device,No Internet,3,37.74,Fail
+20260595,Urban (Beirut),Tablet,Fiber/DSL,21,89.74,Pass
+20260596,Refugee Camp,Smartphone,No Internet,3,40.18,Fail
+20260597,Urban (Beirut),Tablet,Fiber/DSL,14,78.3,Pass
+20260598,Urban (Beirut),Tablet,Fiber/DSL,15,75.02,Pass
+20260599,Urban (Beirut),Laptop,Fiber/DSL,18,100.0,Pass
+20260600,Urban (Beirut),Laptop,Fiber/DSL,18,96.84,Pass
+20260601,Urban (Beirut),Laptop,4G,23,90.34,Pass
+20260602,Refugee Camp,Shared Device,No Internet,4,38.53,Fail
+20260603,Refugee Camp,Shared Device,No Internet,2,49.42,Fail
+20260604,Rural (Akkar/Bekaa),Laptop,3G/Spotty,13,91.37,Pass
+20260605,Refugee Camp,Shared Device,No Internet,4,25.56,Fail
+20260606,Rural (Akkar/Bekaa),Smartphone,4G,8,84.9,Pass
+20260607,Rural (Akkar/Bekaa),Smartphone,No Internet,10,59.91,Pass
+20260608,Refugee Camp,Shared Device,3G/Spotty,6,49.5,Fail
+20260609,Urban (Beirut),Laptop,Fiber/DSL,23,100.0,Pass
+20260610,Refugee Camp,None,No Internet,7,18.87,Fail
+20260611,Urban (Beirut),Tablet,Fiber/DSL,19,87.49,Pass
+20260612,Urban (Beirut),Laptop,3G/Spotty,19,95.88,Pass
+20260613,Urban (Beirut),Laptop,Fiber/DSL,12,84.39,Pass
+20260614,Rural (Akkar/Bekaa),Smartphone,4G,8,63.1,Pass
+20260615,Urban (Beirut),Laptop,Fiber/DSL,19,76.42,Pass
+20260616,Urban (Beirut),Tablet,4G,12,75.08,Pass
+20260617,Refugee Camp,Shared Device,No Internet,7,32.02,Fail
+20260618,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,9,79.3,Pass
+20260619,Refugee Camp,None,3G/Spotty,3,39.3,Fail
+20260620,Urban (Beirut),Tablet,Fiber/DSL,19,84.82,Pass
+20260621,Urban (Beirut),Smartphone,3G/Spotty,21,76.15,Pass
+20260622,Urban (Beirut),Laptop,Fiber/DSL,15,97.36,Pass
+20260623,Urban (Beirut),Laptop,Fiber/DSL,17,92.54,Pass
+20260624,Urban (Beirut),Laptop,Fiber/DSL,21,94.46,Pass
+20260625,Urban (Beirut),Smartphone,Fiber/DSL,21,87.52,Pass
+20260626,Rural (Akkar/Bekaa),Laptop,3G/Spotty,6,83.15,Pass
+20260627,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,77.45,Pass
+20260628,Urban (Beirut),Laptop,3G/Spotty,18,86.35,Pass
+20260629,Rural (Akkar/Bekaa),Shared Device,No Internet,8,48.71,Fail
+20260630,Urban (Beirut),Laptop,Fiber/DSL,17,94.21,Pass
+20260631,Urban (Beirut),Laptop,4G,20,79.58,Pass
+20260632,Refugee Camp,Shared Device,No Internet,2,31.73,Fail
+20260633,Refugee Camp,Shared Device,No Internet,4,49.44,Fail
+20260634,Urban (Beirut),Laptop,Fiber/DSL,20,91.13,Pass
+20260635,Urban (Beirut),Tablet,Fiber/DSL,16,90.85,Pass
+20260636,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,13,85.56,Pass
+20260637,Urban (Beirut),Tablet,Fiber/DSL,22,83.73,Pass
+20260638,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,13,77.78,Pass
+20260639,Urban (Beirut),Laptop,Fiber/DSL,19,84.61,Pass
+20260640,Rural (Akkar/Bekaa),Smartphone,No Internet,9,51.75,Pass
+20260641,Urban (Beirut),Laptop,Fiber/DSL,12,89.79,Pass
+20260642,Urban (Beirut),Smartphone,4G,20,66.71,Pass
+20260643,Urban (Beirut),Laptop,4G,16,90.39,Pass
+20260644,Urban (Beirut),Laptop,4G,19,84.57,Pass
+20260645,Urban (Beirut),Laptop,Fiber/DSL,12,90.71,Pass
+20260646,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,9,53.15,Pass
+20260647,Urban (Beirut),Laptop,Fiber/DSL,14,70.96,Pass
+20260648,Urban (Beirut),Tablet,Fiber/DSL,16,87.07,Pass
+20260649,Urban (Beirut),Laptop,4G,17,100.0,Pass
+20260650,Urban (Beirut),Laptop,4G,20,90.04,Pass
+20260651,Urban (Beirut),Laptop,3G/Spotty,17,75.83,Pass
+20260652,Urban (Beirut),Laptop,Fiber/DSL,14,91.89,Pass
+20260653,Urban (Beirut),Tablet,Fiber/DSL,14,80.38,Pass
+20260654,Rural (Akkar/Bekaa),Laptop,3G/Spotty,10,74.18,Pass
+20260655,Urban (Beirut),Laptop,Fiber/DSL,23,100.0,Pass
+20260656,Urban (Beirut),Laptop,Fiber/DSL,21,84.26,Pass
+20260657,Urban (Beirut),Tablet,Fiber/DSL,23,81.73,Pass
+20260658,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,13,74.99,Pass
+20260659,Refugee Camp,Smartphone,3G/Spotty,2,70.39,Pass
+20260660,Urban (Beirut),Smartphone,Fiber/DSL,16,80.46,Pass
+20260661,Refugee Camp,Smartphone,3G/Spotty,3,78.12,Pass
+20260662,Urban (Beirut),Laptop,3G/Spotty,21,98.07,Pass
+20260663,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,9,78.15,Pass
+20260664,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,7,62.34,Pass
+20260665,Rural (Akkar/Bekaa),Smartphone,4G,12,83.93,Pass
+20260666,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,71.16,Pass
+20260667,Urban (Beirut),Tablet,Fiber/DSL,17,82.27,Pass
+20260668,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,7,91.62,Pass
+20260669,Urban (Beirut),Laptop,Fiber/DSL,13,96.21,Pass
+20260670,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,9,72.22,Pass
+20260671,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,65.98,Pass
+20260672,Refugee Camp,None,No Internet,7,10.96,Fail
+20260673,Refugee Camp,Shared Device,No Internet,6,40.04,Fail
+20260674,Urban (Beirut),Laptop,Fiber/DSL,16,86.12,Pass
+20260675,Urban (Beirut),Laptop,3G/Spotty,16,88.59,Pass
+20260676,Refugee Camp,Shared Device,3G/Spotty,5,57.59,Pass
+20260677,Urban (Beirut),Laptop,Fiber/DSL,12,100.0,Pass
+20260678,Rural (Akkar/Bekaa),Shared Device,4G,13,76.74,Pass
+20260679,Urban (Beirut),Laptop,Fiber/DSL,17,100.0,Pass
+20260680,Urban (Beirut),Laptop,Fiber/DSL,20,81.46,Pass
+20260681,Rural (Akkar/Bekaa),Smartphone,4G,6,52.4,Pass
+20260682,Urban (Beirut),Tablet,Fiber/DSL,14,83.84,Pass
+20260683,Urban (Beirut),Laptop,Fiber/DSL,22,98.53,Pass
+20260684,Refugee Camp,Shared Device,No Internet,2,40.07,Fail
+20260685,Urban (Beirut),Smartphone,3G/Spotty,17,82.26,Pass
+20260686,Urban (Beirut),Tablet,Fiber/DSL,22,69.72,Pass
+20260687,Urban (Beirut),Laptop,Fiber/DSL,22,96.92,Pass
+20260688,Rural (Akkar/Bekaa),Smartphone,4G,12,70.25,Pass
+20260689,Rural (Akkar/Bekaa),Smartphone,4G,13,84.82,Pass
+20260690,Refugee Camp,Smartphone,3G/Spotty,2,73.53,Pass
+20260691,Urban (Beirut),Laptop,4G,23,89.17,Pass
+20260692,Refugee Camp,Shared Device,No Internet,7,59.23,Pass
+20260693,Rural (Akkar/Bekaa),Laptop,4G,11,89.78,Pass
+20260694,Urban (Beirut),Smartphone,Fiber/DSL,20,96.83,Pass
+20260695,Urban (Beirut),Laptop,4G,15,81.49,Pass
+20260696,Rural (Akkar/Bekaa),Shared Device,4G,9,56.63,Pass
+20260697,Refugee Camp,None,No Internet,4,27.92,Fail
+20260698,Urban (Beirut),Laptop,3G/Spotty,19,80.64,Pass
+20260699,Urban (Beirut),Laptop,Fiber/DSL,14,99.09,Pass
+20260700,Urban (Beirut),Smartphone,Fiber/DSL,22,81.33,Pass
+20260701,Refugee Camp,Smartphone,No Internet,6,66.71,Pass
+20260702,Rural (Akkar/Bekaa),Smartphone,4G,7,72.38,Pass
+20260703,Urban (Beirut),Laptop,4G,20,92.6,Pass
+20260704,Rural (Akkar/Bekaa),Laptop,3G/Spotty,11,100.0,Pass
+20260705,Urban (Beirut),Laptop,Fiber/DSL,18,93.46,Pass
+20260706,Refugee Camp,Shared Device,3G/Spotty,6,57.79,Pass
+20260707,Urban (Beirut),Tablet,Fiber/DSL,20,100.0,Pass
+20260708,Rural (Akkar/Bekaa),Smartphone,No Internet,6,48.26,Fail
+20260709,Urban (Beirut),Laptop,Fiber/DSL,13,99.89,Pass
+20260710,Urban (Beirut),Tablet,Fiber/DSL,16,82.54,Pass
+20260711,Rural (Akkar/Bekaa),Smartphone,4G,8,78.5,Pass
+20260712,Urban (Beirut),Laptop,Fiber/DSL,12,100.0,Pass
+20260713,Refugee Camp,Smartphone,No Internet,3,72.29,Pass
+20260714,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,74.38,Pass
+20260715,Refugee Camp,Shared Device,3G/Spotty,2,67.36,Pass
+20260716,Rural (Akkar/Bekaa),Laptop,4G,12,100.0,Pass
+20260717,Rural (Akkar/Bekaa),Smartphone,4G,13,88.45,Pass
+20260718,Rural (Akkar/Bekaa),Laptop,3G/Spotty,8,74.44,Pass
+20260719,Urban (Beirut),Tablet,4G,12,61.66,Pass
+20260720,Urban (Beirut),Tablet,Fiber/DSL,19,100.0,Pass
+20260721,Urban (Beirut),Tablet,4G,23,79.34,Pass
+20260722,Refugee Camp,Shared Device,3G/Spotty,7,68.22,Pass
+20260723,Rural (Akkar/Bekaa),Smartphone,4G,11,62.92,Pass
+20260724,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,13,74.68,Pass
+20260725,Urban (Beirut),Laptop,4G,16,86.48,Pass
+20260726,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,70.29,Pass
+20260727,Refugee Camp,Smartphone,No Internet,4,57.94,Pass
+20260728,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,85.87,Pass
+20260729,Refugee Camp,Shared Device,No Internet,7,44.86,Fail
+20260730,Rural (Akkar/Bekaa),Smartphone,No Internet,7,50.83,Pass
+20260731,Rural (Akkar/Bekaa),Laptop,3G/Spotty,7,80.66,Pass
+20260732,Refugee Camp,Smartphone,3G/Spotty,2,62.68,Pass
+20260733,Urban (Beirut),Laptop,3G/Spotty,18,70.03,Pass
+20260734,Urban (Beirut),Laptop,Fiber/DSL,14,100.0,Pass
+20260735,Rural (Akkar/Bekaa),Laptop,3G/Spotty,12,81.4,Pass
+20260736,Urban (Beirut),Laptop,Fiber/DSL,18,77.1,Pass
+20260737,Urban (Beirut),Smartphone,4G,14,66.53,Pass
+20260738,Urban (Beirut),Tablet,Fiber/DSL,15,90.4,Pass
+20260739,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,9,73.05,Pass
+20260740,Urban (Beirut),Tablet,Fiber/DSL,18,84.44,Pass
+20260741,Rural (Akkar/Bekaa),Smartphone,No Internet,8,52.24,Pass
+20260742,Urban (Beirut),Tablet,Fiber/DSL,15,85.59,Pass
+20260743,Urban (Beirut),Laptop,3G/Spotty,14,89.99,Pass
+20260744,Urban (Beirut),Laptop,4G,17,76.53,Pass
+20260745,Rural (Akkar/Bekaa),Laptop,3G/Spotty,6,86.66,Pass
+20260746,Urban (Beirut),Laptop,Fiber/DSL,23,99.81,Pass
+20260747,Urban (Beirut),Laptop,Fiber/DSL,16,92.01,Pass
+20260748,Urban (Beirut),Laptop,4G,12,96.88,Pass
+20260749,Rural (Akkar/Bekaa),Smartphone,4G,9,89.15,Pass
+20260750,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,9,48.83,Fail
+20260751,Urban (Beirut),Laptop,Fiber/DSL,17,98.91,Pass
+20260752,Urban (Beirut),Laptop,Fiber/DSL,22,89.62,Pass
+20260753,Rural (Akkar/Bekaa),Laptop,No Internet,7,76.21,Pass
+20260754,Urban (Beirut),Laptop,Fiber/DSL,21,100.0,Pass
+20260755,Refugee Camp,Shared Device,No Internet,6,42.64,Fail
+20260756,Urban (Beirut),Laptop,4G,15,100.0,Pass
+20260757,Urban (Beirut),Laptop,Fiber/DSL,19,82.93,Pass
+20260758,Urban (Beirut),Tablet,Fiber/DSL,14,78.79,Pass
+20260759,Urban (Beirut),Laptop,4G,13,92.82,Pass
+20260760,Urban (Beirut),Laptop,3G/Spotty,23,90.92,Pass
+20260761,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,88.95,Pass
+20260762,Urban (Beirut),Smartphone,Fiber/DSL,23,81.89,Pass
+20260763,Urban (Beirut),Laptop,4G,13,96.57,Pass
+20260764,Refugee Camp,Shared Device,3G/Spotty,6,55.88,Pass
+20260765,Rural (Akkar/Bekaa),Laptop,4G,10,71.95,Pass
+20260766,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,9,66.61,Pass
+20260767,Rural (Akkar/Bekaa),Smartphone,4G,12,63.25,Pass
+20260768,Urban (Beirut),Laptop,Fiber/DSL,15,99.16,Pass
+20260769,Urban (Beirut),Tablet,4G,13,58.16,Pass
+20260770,Refugee Camp,Shared Device,No Internet,6,55.67,Pass
+20260771,Rural (Akkar/Bekaa),Shared Device,4G,7,42.53,Fail
+20260772,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,7,65.76,Pass
+20260773,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,7,64.76,Pass
+20260774,Urban (Beirut),Laptop,Fiber/DSL,22,100.0,Pass
+20260775,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,73.23,Pass
+20260776,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,13,75.96,Pass
+20260777,Refugee Camp,None,No Internet,3,39.29,Fail
+20260778,Urban (Beirut),Tablet,Fiber/DSL,22,100.0,Pass
+20260779,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,54.65,Pass
+20260780,Refugee Camp,Shared Device,3G/Spotty,2,44.85,Fail
+20260781,Urban (Beirut),Laptop,Fiber/DSL,20,95.94,Pass
+20260782,Refugee Camp,Shared Device,No Internet,7,41.0,Fail
+20260783,Rural (Akkar/Bekaa),Laptop,3G/Spotty,9,86.07,Pass
+20260784,Refugee Camp,Shared Device,No Internet,3,39.02,Fail
+20260785,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,10,68.42,Pass
+20260786,Urban (Beirut),Laptop,Fiber/DSL,15,90.85,Pass
+20260787,Urban (Beirut),Laptop,Fiber/DSL,16,83.46,Pass
+20260788,Rural (Akkar/Bekaa),Shared Device,4G,13,65.42,Pass
+20260789,Urban (Beirut),Laptop,3G/Spotty,18,85.1,Pass
+20260790,Refugee Camp,Shared Device,3G/Spotty,7,38.91,Fail
+20260791,Urban (Beirut),Laptop,Fiber/DSL,16,100.0,Pass
+20260792,Urban (Beirut),Laptop,Fiber/DSL,23,87.21,Pass
+20260793,Rural (Akkar/Bekaa),Smartphone,No Internet,13,74.57,Pass
+20260794,Urban (Beirut),Laptop,3G/Spotty,21,77.11,Pass
+20260795,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,65.71,Pass
+20260796,Urban (Beirut),Tablet,4G,20,68.61,Pass
+20260797,Refugee Camp,Shared Device,3G/Spotty,2,71.16,Pass
+20260798,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,12,79.31,Pass
+20260799,Urban (Beirut),Laptop,Fiber/DSL,19,92.78,Pass
+20260800,Urban (Beirut),Tablet,Fiber/DSL,19,73.68,Pass
+20260801,Urban (Beirut),Laptop,Fiber/DSL,22,92.73,Pass
+20260802,Refugee Camp,Smartphone,No Internet,6,54.61,Pass
+20260803,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,11,69.62,Pass
+20260804,Refugee Camp,Smartphone,No Internet,4,59.15,Pass
+20260805,Urban (Beirut),Laptop,Fiber/DSL,14,92.74,Pass
+20260806,Rural (Akkar/Bekaa),Smartphone,4G,13,89.78,Pass
+20260807,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,9,86.33,Pass
+20260808,Urban (Beirut),Laptop,Fiber/DSL,21,100.0,Pass
+20260809,Rural (Akkar/Bekaa),Smartphone,No Internet,7,42.67,Fail
+20260810,Urban (Beirut),Laptop,4G,22,85.22,Pass
+20260811,Rural (Akkar/Bekaa),Shared Device,No Internet,11,52.81,Pass
+20260812,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,74.05,Pass
+20260813,Urban (Beirut),Tablet,Fiber/DSL,18,100.0,Pass
+20260814,Rural (Akkar/Bekaa),Laptop,3G/Spotty,10,85.51,Pass
+20260815,Urban (Beirut),Tablet,Fiber/DSL,21,88.87,Pass
+20260816,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,78.3,Pass
+20260817,Urban (Beirut),Smartphone,4G,17,88.92,Pass
+20260818,Urban (Beirut),Laptop,3G/Spotty,20,85.26,Pass
+20260819,Urban (Beirut),Laptop,4G,22,84.55,Pass
+20260820,Urban (Beirut),Laptop,Fiber/DSL,16,93.57,Pass
+20260821,Rural (Akkar/Bekaa),Smartphone,4G,11,76.44,Pass
+20260822,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,12,57.12,Pass
+20260823,Rural (Akkar/Bekaa),Smartphone,4G,6,69.04,Pass
+20260824,Urban (Beirut),Laptop,Fiber/DSL,19,72.47,Pass
+20260825,Urban (Beirut),Tablet,Fiber/DSL,12,89.19,Pass
+20260826,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,10,57.06,Pass
+20260827,Urban (Beirut),Tablet,Fiber/DSL,22,82.36,Pass
+20260828,Rural (Akkar/Bekaa),Laptop,3G/Spotty,11,75.07,Pass
+20260829,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,12,75.54,Pass
+20260830,Refugee Camp,Shared Device,No Internet,3,32.73,Fail
+20260831,Rural (Akkar/Bekaa),Laptop,No Internet,10,68.38,Pass
+20260832,Urban (Beirut),Tablet,4G,23,75.97,Pass
+20260833,Urban (Beirut),Laptop,Fiber/DSL,18,90.89,Pass
+20260834,Urban (Beirut),Laptop,Fiber/DSL,16,100.0,Pass
+20260835,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,75.3,Pass
+20260836,Urban (Beirut),Laptop,Fiber/DSL,16,100.0,Pass
+20260837,Refugee Camp,Shared Device,No Internet,4,42.7,Fail
+20260838,Rural (Akkar/Bekaa),Smartphone,4G,12,80.76,Pass
+20260839,Rural (Akkar/Bekaa),Shared Device,4G,8,65.29,Pass
+20260840,Urban (Beirut),Tablet,4G,15,71.4,Pass
+20260841,Refugee Camp,Shared Device,No Internet,5,57.59,Pass
+20260842,Urban (Beirut),Laptop,4G,20,89.57,Pass
+20260843,Rural (Akkar/Bekaa),Smartphone,4G,9,57.44,Pass
+20260844,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,6,59.26,Pass
+20260845,Refugee Camp,Shared Device,No Internet,2,60.62,Pass
+20260846,Urban (Beirut),Smartphone,Fiber/DSL,23,92.27,Pass
+20260847,Rural (Akkar/Bekaa),Laptop,3G/Spotty,6,78.56,Pass
+20260848,Urban (Beirut),Laptop,Fiber/DSL,16,92.89,Pass
+20260849,Refugee Camp,Smartphone,No Internet,6,65.1,Pass
+20260850,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,9,64.19,Pass
+20260851,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,6,75.51,Pass
+20260852,Refugee Camp,Shared Device,No Internet,5,48.28,Fail
+20260853,Urban (Beirut),Laptop,4G,16,80.75,Pass
+20260854,Rural (Akkar/Bekaa),Laptop,3G/Spotty,11,65.75,Pass
+20260855,Rural (Akkar/Bekaa),Shared Device,4G,11,77.48,Pass
+20260856,Urban (Beirut),Laptop,Fiber/DSL,22,100.0,Pass
+20260857,Urban (Beirut),Smartphone,Fiber/DSL,15,83.71,Pass
+20260858,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,7,61.61,Pass
+20260859,Urban (Beirut),Laptop,4G,19,89.75,Pass
+20260860,Urban (Beirut),Laptop,4G,21,82.09,Pass
+20260861,Urban (Beirut),Laptop,Fiber/DSL,20,100.0,Pass
+20260862,Urban (Beirut),Laptop,3G/Spotty,23,94.79,Pass
+20260863,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,74.47,Pass
+20260864,Urban (Beirut),Laptop,Fiber/DSL,18,91.63,Pass
+20260865,Refugee Camp,Shared Device,No Internet,3,63.84,Pass
+20260866,Urban (Beirut),Smartphone,Fiber/DSL,13,93.0,Pass
+20260867,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,71.58,Pass
+20260868,Refugee Camp,None,No Internet,3,34.15,Fail
+20260869,Urban (Beirut),Laptop,Fiber/DSL,22,89.2,Pass
+20260870,Refugee Camp,Shared Device,No Internet,6,46.46,Fail
+20260871,Urban (Beirut),Laptop,Fiber/DSL,17,84.9,Pass
+20260872,Refugee Camp,Shared Device,No Internet,3,35.57,Fail
+20260873,Refugee Camp,None,3G/Spotty,6,67.49,Pass
+20260874,Rural (Akkar/Bekaa),Smartphone,4G,12,69.41,Pass
+20260875,Refugee Camp,None,3G/Spotty,2,21.04,Fail
+20260876,Rural (Akkar/Bekaa),Smartphone,4G,11,68.93,Pass
+20260877,Urban (Beirut),Laptop,4G,14,83.62,Pass
+20260878,Urban (Beirut),Tablet,Fiber/DSL,14,71.7,Pass
+20260879,Refugee Camp,Smartphone,No Internet,7,61.93,Pass
+20260880,Refugee Camp,Smartphone,3G/Spotty,4,75.17,Pass
+20260881,Urban (Beirut),Laptop,Fiber/DSL,14,96.2,Pass
+20260882,Urban (Beirut),Laptop,4G,14,96.57,Pass
+20260883,Urban (Beirut),Laptop,Fiber/DSL,19,90.28,Pass
+20260884,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,9,54.69,Pass
+20260885,Refugee Camp,Shared Device,No Internet,7,55.02,Pass
+20260886,Urban (Beirut),Smartphone,Fiber/DSL,16,74.45,Pass
+20260887,Urban (Beirut),Laptop,Fiber/DSL,17,79.0,Pass
+20260888,Refugee Camp,Smartphone,3G/Spotty,6,67.25,Pass
+20260889,Urban (Beirut),Laptop,Fiber/DSL,23,98.11,Pass
+20260890,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,13,67.32,Pass
+20260891,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,12,59.71,Pass
+20260892,Urban (Beirut),Laptop,Fiber/DSL,12,90.58,Pass
+20260893,Rural (Akkar/Bekaa),Shared Device,4G,10,69.5,Pass
+20260894,Urban (Beirut),Laptop,Fiber/DSL,17,90.29,Pass
+20260895,Urban (Beirut),Smartphone,4G,20,83.17,Pass
+20260896,Rural (Akkar/Bekaa),Shared Device,4G,9,76.48,Pass
+20260897,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,85.38,Pass
+20260898,Rural (Akkar/Bekaa),Shared Device,4G,9,67.08,Pass
+20260899,Urban (Beirut),Laptop,4G,20,100.0,Pass
+20260900,Refugee Camp,None,3G/Spotty,2,36.39,Fail
+20260901,Urban (Beirut),Laptop,Fiber/DSL,17,97.97,Pass
+20260902,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,6,67.8,Pass
+20260903,Urban (Beirut),Laptop,Fiber/DSL,19,100.0,Pass
+20260904,Urban (Beirut),Laptop,4G,18,78.93,Pass
+20260905,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,75.47,Pass
+20260906,Urban (Beirut),Laptop,Fiber/DSL,18,100.0,Pass
+20260907,Urban (Beirut),Tablet,Fiber/DSL,12,75.36,Pass
+20260908,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,9,70.33,Pass
+20260909,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,7,59.47,Pass
+20260910,Refugee Camp,None,No Internet,5,28.69,Fail
+20260911,Urban (Beirut),Tablet,Fiber/DSL,16,84.55,Pass
+20260912,Urban (Beirut),Tablet,Fiber/DSL,21,95.49,Pass
+20260913,Urban (Beirut),Laptop,4G,17,78.55,Pass
+20260914,Refugee Camp,None,3G/Spotty,4,32.72,Fail
+20260915,Urban (Beirut),Tablet,Fiber/DSL,13,64.48,Pass
+20260916,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,13,83.57,Pass
+20260917,Urban (Beirut),Laptop,Fiber/DSL,18,78.41,Pass
+20260918,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,80.18,Pass
+20260919,Urban (Beirut),Laptop,Fiber/DSL,18,100.0,Pass
+20260920,Rural (Akkar/Bekaa),Laptop,4G,9,75.7,Pass
+20260921,Rural (Akkar/Bekaa),Shared Device,4G,11,59.84,Pass
+20260922,Rural (Akkar/Bekaa),Shared Device,4G,8,67.6,Pass
+20260923,Urban (Beirut),Laptop,Fiber/DSL,15,94.37,Pass
+20260924,Urban (Beirut),Laptop,3G/Spotty,16,98.63,Pass
+20260925,Urban (Beirut),Laptop,Fiber/DSL,18,89.34,Pass
+20260926,Urban (Beirut),Laptop,Fiber/DSL,15,100.0,Pass
+20260927,Urban (Beirut),Laptop,3G/Spotty,22,100.0,Pass
+20260928,Refugee Camp,Shared Device,3G/Spotty,6,70.51,Pass
+20260929,Urban (Beirut),Tablet,4G,14,72.95,Pass
+20260930,Urban (Beirut),Smartphone,4G,23,62.96,Pass
+20260931,Refugee Camp,Smartphone,3G/Spotty,4,71.75,Pass
+20260932,Refugee Camp,Shared Device,3G/Spotty,2,56.9,Pass
+20260933,Refugee Camp,Shared Device,No Internet,4,50.62,Pass
+20260934,Urban (Beirut),Laptop,Fiber/DSL,23,93.81,Pass
+20260935,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,13,72.02,Pass
+20260936,Urban (Beirut),Laptop,4G,18,87.75,Pass
+20260937,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,10,87.53,Pass
+20260938,Urban (Beirut),Laptop,Fiber/DSL,17,81.72,Pass
+20260939,Urban (Beirut),Laptop,Fiber/DSL,17,91.1,Pass
+20260940,Urban (Beirut),Tablet,Fiber/DSL,20,100.0,Pass
+20260941,Refugee Camp,Shared Device,3G/Spotty,7,55.76,Pass
+20260942,Refugee Camp,Shared Device,3G/Spotty,7,66.6,Pass
+20260943,Urban (Beirut),Tablet,4G,20,84.06,Pass
+20260944,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,12,58.18,Pass
+20260945,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,66.44,Pass
+20260946,Urban (Beirut),Laptop,Fiber/DSL,23,82.09,Pass
+20260947,Urban (Beirut),Laptop,Fiber/DSL,15,90.14,Pass
+20260948,Urban (Beirut),Laptop,Fiber/DSL,18,100.0,Pass
+20260949,Urban (Beirut),Laptop,4G,19,95.64,Pass
+20260950,Rural (Akkar/Bekaa),Smartphone,No Internet,7,72.93,Pass
+20260951,Urban (Beirut),Tablet,Fiber/DSL,21,100.0,Pass
+20260952,Refugee Camp,Shared Device,3G/Spotty,7,55.17,Pass
+20260953,Urban (Beirut),Laptop,4G,21,100.0,Pass
+20260954,Urban (Beirut),Smartphone,Fiber/DSL,16,71.41,Pass
+20260955,Urban (Beirut),Smartphone,Fiber/DSL,13,83.95,Pass
+20260956,Urban (Beirut),Tablet,Fiber/DSL,14,70.34,Pass
+20260957,Urban (Beirut),Tablet,Fiber/DSL,16,82.4,Pass
+20260958,Urban (Beirut),Laptop,4G,23,82.57,Pass
+20260959,Refugee Camp,None,3G/Spotty,7,63.72,Pass
+20260960,Urban (Beirut),Laptop,Fiber/DSL,21,91.58,Pass
+20260961,Refugee Camp,Shared Device,3G/Spotty,4,51.9,Pass
+20260962,Urban (Beirut),Tablet,Fiber/DSL,14,87.13,Pass
+20260963,Urban (Beirut),Laptop,Fiber/DSL,23,94.52,Pass
+20260964,Urban (Beirut),Laptop,4G,22,94.12,Pass
+20260965,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,11,78.71,Pass
+20260966,Refugee Camp,Shared Device,No Internet,3,71.88,Pass
+20260967,Urban (Beirut),Laptop,Fiber/DSL,18,95.4,Pass
+20260968,Urban (Beirut),Laptop,Fiber/DSL,16,80.99,Pass
+20260969,Urban (Beirut),Smartphone,4G,17,85.9,Pass
+20260970,Rural (Akkar/Bekaa),Smartphone,4G,6,85.4,Pass
+20260971,Refugee Camp,Shared Device,No Internet,6,48.84,Fail
+20260972,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,81.43,Pass
+20260973,Urban (Beirut),Laptop,Fiber/DSL,22,60.98,Pass
+20260974,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,13,74.34,Pass
+20260975,Urban (Beirut),Laptop,Fiber/DSL,19,86.96,Pass
+20260976,Rural (Akkar/Bekaa),Shared Device,3G/Spotty,13,66.48,Pass
+20260977,Refugee Camp,Shared Device,No Internet,5,42.53,Fail
+20260978,Rural (Akkar/Bekaa),Smartphone,4G,6,77.11,Pass
+20260979,Refugee Camp,Shared Device,3G/Spotty,5,61.07,Pass
+20260980,Urban (Beirut),Laptop,Fiber/DSL,18,89.04,Pass
+20260981,Refugee Camp,Smartphone,No Internet,4,59.39,Pass
+20260982,Urban (Beirut),Laptop,Fiber/DSL,17,99.97,Pass
+20260983,Rural (Akkar/Bekaa),Smartphone,3G/Spotty,8,73.08,Pass
+20260984,Refugee Camp,Smartphone,No Internet,7,55.74,Pass
+20260985,Refugee Camp,Shared Device,3G/Spotty,7,60.2,Pass
+20260986,Urban (Beirut),Laptop,3G/Spotty,12,66.31,Pass
+20260987,Refugee Camp,Smartphone,No Internet,5,65.45,Pass
+20260988,Urban (Beirut),Laptop,Fiber/DSL,20,100.0,Pass
+20260989,Urban (Beirut),Tablet,Fiber/DSL,19,75.16,Pass
+20260990,Refugee Camp,Smartphone,3G/Spotty,4,73.15,Pass
+20260991,Urban (Beirut),Tablet,Fiber/DSL,18,95.53,Pass
+20260992,Urban (Beirut),Laptop,3G/Spotty,13,85.77,Pass
+20260993,Refugee Camp,Smartphone,No Internet,7,65.88,Pass
+20260994,Urban (Beirut),Tablet,Fiber/DSL,13,71.68,Pass
+20260995,Urban (Beirut),Laptop,Fiber/DSL,21,100.0,Pass
+20260996,Rural (Akkar/Bekaa),Smartphone,4G,7,75.0,Pass
+20260997,Refugee Camp,Shared Device,No Internet,6,53.26,Pass
+20260998,Refugee Camp,Shared Device,3G/Spotty,7,58.12,Pass
+20260999,Urban (Beirut),Laptop,Fiber/DSL,19,100.0,Pass
+20261000,Urban (Beirut),Laptop,4G,12,87.77,Pass
